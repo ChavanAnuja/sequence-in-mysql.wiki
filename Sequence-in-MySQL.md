@@ -7,11 +7,17 @@
 
 ## Example:
 Create Table Employee (
+
    emp_id INT AUTO_INCREMENT,
+
    emp_name VARCHAR (20) NOT NULL,
+
    age INT NOT NULL,
+
    address CHAR (25),
+
    salary DECIMAL (18, 2),
+
    PRIMARY KEY (emp_id)
 );
 
