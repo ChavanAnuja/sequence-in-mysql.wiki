@@ -14,11 +14,8 @@ Create Table Employee (
 
    age INT NOT NULL,
 
-   address CHAR (25),
-
-   salary DECIMAL (18, 2),
-
    PRIMARY KEY (emp_id)
+
 );
 
 
